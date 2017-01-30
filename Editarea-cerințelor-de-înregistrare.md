@@ -22,4 +22,5 @@ Exact ca și la celelalte, căutați linia 31, unde ve-ți găsi condiția `strl
 
 ### Extra
 Puteți adăuga condiții noi, pentru a vă personaliza cerințele după propriul plac. Un tutorial amănunțit puteți găsi [aici](http://php.net/manual/ro/control-structures.if.php).
-Mulțumesc <Hysteria Metin2> (din păcate nu-ți cunosc numele) pentru feedback!
+
+Mulțumesc \<Hysteria Metin2\> (din păcate nu-ți cunosc numele) pentru feedback!
